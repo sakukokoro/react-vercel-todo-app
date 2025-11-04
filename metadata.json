@@ -1,0 +1,5 @@
+{
+  "name": "Full-Stack To-Do List",
+  "description": "A full-stack To-Do list application built with React, Vite, and Vercel Functions, using Vercel Postgres for the database. It allows users to view and add tasks.",
+  "requestFramePermissions": []
+}
